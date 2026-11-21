@@ -92,7 +92,15 @@ Use playback keys without Shift, Alt, Ctrl or Command. Space activates a focused
 
 ## Credits
 
-Designed and built by [Milena Webb](https://milenawebb.com). The demo video, ASMR whispers and all sounds were all custom made for Glaze.
+Designed and built by [Milena Webb](https://milenawebb.com). The demo video was custom made for Glaze. Sound effects from Pixabay, cut and tuned for Glaze.
+
+## Sound credits
+
+The sound effects are short clips cut, trimmed and leveled from these Pixabay sound effects, used under the [Pixabay Content License](https://pixabay.com/service/license-summary/):
+
+- squish-1, squish-2, squish-3: "Sensory foam ASMR" by babydolldaydreams (Pixabay ID 331574)
+- crack-1, crack-2, shatter-1, shatter-2: "Ice cracking" by tanweraman (Pixabay ID 445027)
+- crunch-1, crunch-2, crunch-3: "Cracking" by freesound_community (Pixabay ID 66624)
 
 ## License
 

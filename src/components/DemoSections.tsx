@@ -78,6 +78,7 @@ export function DemoSections() {
       </section>
       <footer className="demo-footer">
         <a href="https://github.com/milenawebb/glaze-skin" target="_blank" rel="noopener noreferrer">GitHub</a> · Apache 2.0 · A sensory experience by <a href="https://milenawebb.com/#glaze" target="_blank" rel="noopener noreferrer">Milena Webb</a>
+        <p className="demo-footer-sounds">Sounds: "Sensory foam ASMR" by babydolldaydreams, "Ice cracking" by tanweraman and "Cracking" by freesound_community, on Pixabay.</p>
       </footer>
     </div>
   );
