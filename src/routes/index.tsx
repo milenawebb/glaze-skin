@@ -101,7 +101,7 @@ function Index() {
       </ClientOnly>
       </div>
       </div>
-      <p className="demo-credit">The demo video was custom made for Glaze. Sound effects from Pixabay, cut and tuned for Glaze.</p>
+      <p className="demo-credit">The demo video and ASMR whispers were custom made for Glaze with Higgsfield. Sound effects from Pixabay, cut and tuned for Glaze.</p>
       <DemoSections />
     </main>
   );

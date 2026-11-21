@@ -92,7 +92,7 @@ Use playback keys without Shift, Alt, Ctrl or Command. Space activates a focused
 
 ## Credits
 
-Designed and built by [Milena Webb](https://milenawebb.com). The demo video was custom made for Glaze. Sound effects from Pixabay, cut and tuned for Glaze.
+Designed and built by [Milena Webb](https://milenawebb.com). The demo video and ASMR whispers were custom made for Glaze with Higgsfield. Sound effects from Pixabay, cut and tuned for Glaze.
 
 ## Sound credits
 
